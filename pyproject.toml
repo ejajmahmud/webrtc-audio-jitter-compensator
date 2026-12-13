@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webrtc-audio-jitter-compensator"
+version = "0.1.0"
+description = "Adaptive playout jitter buffer and packet-loss concealment metadata scheduler for real-time voice agents, balancing target playout delay against late-packet drop rate"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+webrtc-audio-jitter-compensator = "webrtc_audio_jitter_compensator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["webrtc_audio_jitter_compensator*"]
